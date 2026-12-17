@@ -15,8 +15,7 @@
 ## 📌 Quick Links
 
 - 📖 **[Comprehensive Technical Documentation (DOCUMENTATION.md)](./DOCUMENTATION.md)** — In-depth architectural blueprint, API specifications, data models, workflows, and security.
-- 🖥️ **[Frontend Documentation](./client/README.md)** — React 19 architecture, components, i18n, and state management.
-- ⚙️ **[Backend Documentation](./server/README.md)** — Express 5 REST API, Passport JWT, Stripe webhooks, and Nodemailer.
+- 🌐 **[Live site (solutionslangues.com)](https://solutionslangues.com/)**
 
 ---
 
